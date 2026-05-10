@@ -1,0 +1,147 @@
+:host {
+	display: block;
+	min-height: 100vh;
+}
+
+.shell {
+	min-height: 100vh;
+	display: grid;
+	grid-template-columns: 18rem minmax(0, 1fr);
+}
+
+.topbar {
+	position: sticky;
+	top: 0;
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+	padding: 1.25rem;
+	background: rgba(255, 255, 255, 0.78);
+	border-right: 1px solid var(--line);
+	backdrop-filter: blur(16px);
+}
+
+.brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.7rem;
+	color: var(--text);
+	text-decoration: none;
+	font-size: 1.18rem;
+	font-weight: 830;
+}
+
+.brand-mark {
+	display: inline-grid;
+	place-items: center;
+	width: 2.45rem;
+	aspect-ratio: 1;
+	border-radius: 8px;
+	background: var(--accent);
+	color: #ffffff;
+	box-shadow: 0 10px 22px rgba(15, 143, 131, 0.24);
+}
+
+.nav {
+	display: grid;
+	gap: 0.45rem;
+}
+
+.nav a,
+.ghost-button {
+	display: flex;
+	align-items: center;
+	width: 100%;
+	min-height: 2.7rem;
+	color: var(--muted);
+	text-decoration: none;
+	border-radius: 8px;
+	border: 1px solid transparent;
+	background: transparent;
+	padding: 0.72rem 0.85rem;
+	font-weight: 720;
+	cursor: pointer;
+	transition: color 160ms ease, background 160ms ease, border-color 160ms ease;
+}
+
+.nav a:hover,
+.ghost-button:hover {
+	color: var(--text);
+	background: var(--surface-soft);
+}
+
+.nav a.active {
+	color: var(--accent-strong);
+	background: #e2f5f1;
+	border-color: rgba(15, 143, 131, 0.18);
+}
+
+.account-chip {
+	margin-top: auto;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.6rem;
+	width: 100%;
+	padding: 0.8rem;
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	background: #ffffff;
+	color: var(--text);
+	box-shadow: 0 10px 25px rgba(23, 33, 31, 0.08);
+}
+
+.dot {
+	width: 0.7rem;
+	height: 0.7rem;
+	border-radius: 999px;
+	background: var(--accent-warm);
+	box-shadow: 0 0 0 4px rgba(232, 93, 67, 0.13);
+}
+
+.page-frame {
+	width: min(1180px, 100%);
+	margin: 0 auto;
+	padding: clamp(1rem, 3vw, 2rem);
+}
+
+@media (max-width: 860px) {
+	.shell {
+		grid-template-columns: 1fr;
+	}
+
+	.topbar {
+		position: static;
+		height: auto;
+		flex-direction: row;
+		align-items: center;
+		flex-wrap: wrap;
+		border-right: 0;
+		border-bottom: 1px solid var(--line);
+	}
+
+	.nav {
+		display: flex;
+		flex: 1 1 100%;
+		flex-wrap: wrap;
+	}
+
+	.nav a,
+	.ghost-button {
+		width: auto;
+	}
+
+	.account-chip {
+		margin-top: 0;
+		width: auto;
+	}
+}
+
+@media (max-width: 520px) {
+	.nav a,
+	.ghost-button,
+	.account-chip {
+		width: 100%;
+		justify-content: center;
+	}
+}

@@ -1,0 +1,18 @@
+
+  \{^_^}/ hi!
+
+  Loading db.json
+  Done
+
+  Resources
+  http://localhost:3000/users
+  http://localhost:3000/articles
+
+  Home
+  http://localhost:3000
+
+  Type s + enter at any time to create a snapshot of the database
+  Watching...
+
+[0mGET /articles [32m200[0m 18.593 ms - -[0m
+[0mGET /articles [32m200[0m 5.515 ms - -[0m
